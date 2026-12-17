@@ -1,0 +1,13 @@
+{
+  "name": "ixnode-merchant-sdk",
+  "private": true,
+  "type": "module",
+  "description": "Merchant HMAC client and a local mock gateway. No account required.",
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "sandbox": "node sandbox-cli/server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
